@@ -95,7 +95,7 @@ const intro = {
 ## 📈 GitHub Contribution Activity
 
 <p align="center">
-  
+  <img
     src="https://raw.githubusercontent.com/Shivam100xdev/Shivam100xdev/activity-assets/activity-365d.svg"
     alt="GitHub contribution activity for the last 365 days"
   
